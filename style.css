@@ -1,0 +1,425 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+.top-header {
+    display: flex;
+    align-items: center;
+    background: #003366;
+    color: white;
+    padding: 15px;
+}
+
+.logo {
+    width: 80px;
+    margin-right: 15px;
+}
+
+.school-name h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.school-name p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* MENU */
+.menu {
+    background: #0059b3;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* SLIDER */
+.slider {
+    background: #000;
+    text-align: center;
+}
+
+
+.slide {
+    display: none;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: auto;
+    /* full image height */
+    max-height: 500px;
+    /* optional: control size */
+    object-fit: contain;
+    /* SHOW FULL IMAGE */
+    background: #000;
+    /* black background like projector */
+}
+
+
+.caption {
+    position: absolute;
+    bottom: 25px;
+    left: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 12px 18px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.fade {
+    animation: fadeEffect 1.5s;
+}
+
+@keyframes fadeEffect {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* CONTENT */
+.section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .top-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .slide img {
+        height: 220px;
+    }
+
+    .caption {
+        font-size: 16px;
+        left: 15px;
+        bottom: 15px;
+    }
+
+    /* Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Header */
+    .header {
+        background: #0b3c5d;
+        color: white;
+        padding: 15px 0;
+    }
+
+    .header-inner {
+        width: 90%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 80px;
+    }
+
+    /* Navbar */
+    .navbar {
+        background: #072f47;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+        text-decoration: underline;
+    }
+
+    /* Contact Section */
+    .contact-section {
+        padding: 40px 0;
+        background: #f4f6f8;
+    }
+
+    .contact-section h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .notice-box {
+        background: white;
+        width: 80%;
+        margin: 40px auto;
+        /* 👈 UP & DOWN spacing */
+        padding: 25px;
+        border-radius: 4px;
+    }
+
+
+    /* Contact Info */
+    .contact-info {
+        flex: 1;
+        background: white;
+        padding: 25px;
+        border-radius: 5px;
+    }
+
+    .contact-info h3 {
+        margin-bottom: 15px;
+    }
+
+    .contact-info p {
+        margin: 10px 0;
+    }
+
+    /* Contact Form */
+    .contact-form {
+        flex: 1;
+        background: white;
+        padding: 25px;
+        border-radius: 5px;
+    }
+
+    .contact-form h3 {
+        margin-bottom: 15px;
+    }
+
+    .contact-form label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+    }
+
+    .contact-form button {
+        margin-top: 15px;
+        padding: 10px;
+        width: 100%;
+        background: #0b3c5d;
+        color: white;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .contact-form button:hover {
+        background: #072f47;
+    }
+
+    /* Footer */
+    .footer {
+        background: #072f47;
+        color: white;
+        text-align: center;
+        padding: 12px 0;
+        margin-top: 30px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .contact-box {
+            flex-direction: column;
+        }
+
+        .header-inner {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .principal-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .principal-section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #003366;
+        }
+
+        .principal-box {
+            display: flex;
+            gap: 30px;
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .principal-box img {
+            width: 250px;
+            border-radius: 8px;
+            border: 3px solid #003366;
+        }
+
+        .principal-text p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .signature {
+            margin-top: 20px;
+            font-style: italic;
+            color: #003366;
+        }
+
+        @media (max-width: 768px) {
+            .principal-box {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .principal-box img {
+                margin: auto;
+            }
+
+            iframe {
+                border-radius: 8px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            }
+
+            .map-box {
+                max-width: 900px;
+                margin-top: 20px;
+            }
+
+            .map-box iframe {
+                border-radius: 8px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            }
+
+        }
+
+        /* ===== MOBILE RESPONSIVE ===== */
+        @media (max-width: 768px) {
+
+            header h1 {
+                font-size: 20px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav a {
+                display: block;
+                margin: 6px 10px;
+                font-size: 15px;
+            }
+
+            .principal-box {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .principal-box img {
+                width: 70%;
+                margin: auto;
+            }
+
+            input,
+            textarea,
+            button {
+                width: 100%;
+            }
+
+            .map-box iframe {
+                height: 250px;
+            }
+
+            /* Principal Desk Section */
+            .principal-box {
+                display: flex;
+                gap: 20px;
+                align-items: flex-start;
+                margin-top: 20px;
+            }
+
+            /* Principal Photo Size */
+            .principal-box img {
+                width: 150px;
+                /* SMALL SIZE */
+                height: auto;
+                border-radius: 8px;
+                border: 2px solid #444;
+            }
+
+            /* Mobile Friendly */
+            @media (max-width: 768px) {
+                .principal-box {
+                    flex-direction: column;
+                    align-items: center;
+                    text-align: center;
+                }
+
+                .principal-box img {
+                    width: 120px;
+                    /* EVEN SMALLER ON PHONE */
+                }
+            }
+
+        }
+
+
+    }
